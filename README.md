@@ -13,12 +13,6 @@ Website is live here:https://preetham078.github.io/shopkey/
 - Add or update products in inventory.
 - Manual barcode entry when the browser does not support camera barcode scanning.
 
-## Run
-
-```bash
-npm install
-npm run dev
-```
 
 Open the Vite URL in a browser. Camera scanning works best in Chrome/Edge on Android or a secure localhost page.
 
