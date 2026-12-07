@@ -2,7 +2,7 @@
 
 A small provision-store billing app for shopkeepers.
 
-Website is live here:https://preetham078.github.io/shopkey/
+Website is live here:https://preethamshaiva.github.io/shopkey/
 
 ## Features
 
